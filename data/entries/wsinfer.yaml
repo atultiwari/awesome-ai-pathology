@@ -59,7 +59,7 @@ summary: Toolkit and model zoo for running patch-level deep learning inference o
 added_on: '2026-08-01'
 last_verified: '2026-08-01'
 metrics:
-  github_stars: 88
+  github_stars: 89
   last_commit: '2024-07-11'
   hf_downloads: null
-  refreshed_on: '2026-12-04'
+  refreshed_on: '2026-12-05'
