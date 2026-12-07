@@ -1,10 +1,112 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "schema_version": "1.0.0",
-  "count": 17,
-  "latest": "2026-W49",
-  "pending_review": 16,
+  "count": 18,
+  "latest": "2026-W50",
+  "pending_review": 17,
   "issues": [
+    {
+      "id": "2026-W50",
+      "year": 2026,
+      "week": 50,
+      "title": "This Week in AI Pathology — 2026, week 50",
+      "reviewed": false,
+      "reviewed_on": null,
+      "intro_html": "<blockquote><p> <strong>Awaiting review</strong> — assembled automatically and published without a pathologist reading it first.</p></blockquote><p>&gt;</p><blockquote><p>This is the trade this project makes on purpose: you get the week's work while it is still this week's, and the reading happens after. Nothing has been filtered out to make that safe — preprints, model releases and small repositories are all here, because leaving them out would defeat the point of a weekly issue.</p></blockquote><p>&gt;</p><blockquote><p><strong>So treat everything below as a pointer, not a recommendation.</strong> Titles and links are reproduced as their source published them. Nothing here has been read, checked, or validated for clinical use, and appearing here is not endorsement. Preprints in particular have not been peer reviewed.</p></blockquote><p>&gt;</p><blockquote><p>This issue will be marked reviewed once it has been read. If something should not be here, <a href=\"https://github.com/atultiwari/awesome-ai-pathology/issues/new/choose\">tell us</a> — it will be corrected or withdrawn.</p></blockquote><p>106 items.</p>",
+      "intro_blocks": [
+        {
+          "kind": "prose",
+          "html": "<blockquote><p> <strong>Awaiting review</strong> — assembled automatically and published without a pathologist reading it first.</p></blockquote><p>&gt;</p><blockquote><p>This is the trade this project makes on purpose: you get the week's work while it is still this week's, and the reading happens after. Nothing has been filtered out to make that safe — preprints, model releases and small repositories are all here, because leaving them out would defeat the point of a weekly issue.</p></blockquote><p>&gt;</p><blockquote><p><strong>So treat everything below as a pointer, not a recommendation.</strong> Titles and links are reproduced as their source published them. Nothing here has been read, checked, or validated for clinical use, and appearing here is not endorsement. Preprints in particular have not been peer reviewed.</p></blockquote><p>&gt;</p><blockquote><p>This issue will be marked reviewed once it has been read. If something should not be here, <a href=\"https://github.com/atultiwari/awesome-ai-pathology/issues/new/choose\">tell us</a> — it will be corrected or withdrawn.</p></blockquote>"
+        },
+        {
+          "kind": "prose",
+          "html": "<p>106 items.</p>"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "🛠️ New Tools",
+          "html": "<p><em>Repositories released or newly discovered.</em></p><ul><li><strong><a href=\"https://github.com/cumc-dcpl/cumc-dcpl-catalog\">cumc-dcpl/cumc-dcpl-catalog</a></strong></li></ul><p><sub>2026-11-20</sub></p><ul><li><strong><a href=\"https://github.com/glkoons/OsteoVision\">glkoons/OsteoVision</a></strong></li></ul><p><sub>2026-11-26</sub></p><ul><li><strong><a href=\"https://github.com/GuanQIANG1999/multimodal-breast-cancer-prognosis\">GuanQIANG1999/multimodal-breast-cancer-prognosis</a></strong></li></ul><p><sub>2026-11-23</sub></p><ul><li><strong><a href=\"https://github.com/caigoufirst/MoTiP\">caigoufirst/MoTiP</a></strong></li></ul><p><sub>2026-11-30 · ★ 2</sub></p><ul><li><strong><a href=\"https://github.com/fpfrankma/pimc-search-pathology\">fpfrankma/pimc-search-pathology</a></strong></li></ul><p><sub>2026-12-01</sub></p><ul><li><strong><a href=\"https://github.com/Saketh1966/PathoAI-Cancer-Detection\">Saketh1966/PathoAI-Cancer-Detection</a></strong></li></ul><p><sub>2026-12-02</sub></p><ul><li><strong><a href=\"https://github.com/amirrezamortazavifard/TissueAI\">amirrezamortazavifard/TissueAI</a></strong></li></ul><p><sub>2026-11-11 · ★ 1</sub></p><ul><li><strong><a href=\"https://github.com/lorenchilll961-debug/nexora-vit-optimization\">lorenchilll961-debug/nexora-vit-optimization</a></strong></li></ul><p><sub>2026-11-13 · ★ 1</sub></p><ul><li><strong><a href=\"2026-W50-full.md#new-tools\">…and 41 more →</a></strong> — the full new tools list for this week.</li></ul>",
+          "blocks": [
+            {
+              "kind": "prose",
+              "html": "<p><em>Repositories released or newly discovered.</em></p>"
+            },
+            {
+              "kind": "prose",
+              "html": "<ul><li><strong><a href=\"https://github.com/cumc-dcpl/cumc-dcpl-catalog\">cumc-dcpl/cumc-dcpl-catalog</a></strong></li></ul><p><sub>2026-11-20</sub></p><ul><li><strong><a href=\"https://github.com/glkoons/OsteoVision\">glkoons/OsteoVision</a></strong></li></ul><p><sub>2026-11-26</sub></p><ul><li><strong><a href=\"https://github.com/GuanQIANG1999/multimodal-breast-cancer-prognosis\">GuanQIANG1999/multimodal-breast-cancer-prognosis</a></strong></li></ul><p><sub>2026-11-23</sub></p><ul><li><strong><a href=\"https://github.com/caigoufirst/MoTiP\">caigoufirst/MoTiP</a></strong></li></ul><p><sub>2026-11-30 · ★ 2</sub></p><ul><li><strong><a href=\"https://github.com/fpfrankma/pimc-search-pathology\">fpfrankma/pimc-search-pathology</a></strong></li></ul><p><sub>2026-12-01</sub></p><ul><li><strong><a href=\"https://github.com/Saketh1966/PathoAI-Cancer-Detection\">Saketh1966/PathoAI-Cancer-Detection</a></strong></li></ul><p><sub>2026-12-02</sub></p><ul><li><strong><a href=\"https://github.com/amirrezamortazavifard/TissueAI\">amirrezamortazavifard/TissueAI</a></strong></li></ul><p><sub>2026-11-11 · ★ 1</sub></p><ul><li><strong><a href=\"https://github.com/lorenchilll961-debug/nexora-vit-optimization\">lorenchilll961-debug/nexora-vit-optimization</a></strong></li></ul><p><sub>2026-11-13 · ★ 1</sub></p><ul><li><strong><a href=\"2026-W50-full.md#new-tools\">…and 41 more →</a></strong> — the full new tools list for this week.</li></ul>"
+            }
+          ],
+          "item_count": 0
+        },
+        {
+          "heading": "🧠 New Models & Datasets",
+          "html": "<p><em>Weights and data published openly.</em></p><ul><li><strong><a href=\"https://huggingface.co/jersobh/qwen2.5-1.5b-crop-pathology-gguf\">jersobh/qwen2.5-1.5b-crop-pathology-gguf</a></strong></li></ul><p><sub>2026-11-14 · 1,409 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_base_patch8_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_base_patch8_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 1,400 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_base_patch16_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_base_patch16_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 1,280 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/PandyaJeet/gemma4-e4b-plant-pathology-gguf\">PandyaJeet/gemma4-e4b-plant-pathology-gguf</a></strong></li></ul><p><sub>2026-11-13 · 1,007 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/jersobh/qwen2.5-1.5b-crop-pathology-merged16b\">jersobh/qwen2.5-1.5b-crop-pathology-merged16b</a></strong></li></ul><p><sub>2026-11-14 · 1,198 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_small_patch16_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_small_patch16_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 869 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_small_patch8_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_small_patch8_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 531 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/mradermacher/Phi_medmcqa_question_generation-pathology_lora-GGUF\">mradermacher/Phi_medmcqa_question_generation-pathology_lora-GGUF</a></strong></li></ul><p><sub>2026-11-19 · 310 downloads</sub></p><ul><li><strong><a href=\"2026-W50-full.md#new-models--datasets\">…and 25 more →</a></strong> — the full new models &amp; datasets list for this week.</li></ul>",
+          "blocks": [
+            {
+              "kind": "prose",
+              "html": "<p><em>Weights and data published openly.</em></p>"
+            },
+            {
+              "kind": "prose",
+              "html": "<ul><li><strong><a href=\"https://huggingface.co/jersobh/qwen2.5-1.5b-crop-pathology-gguf\">jersobh/qwen2.5-1.5b-crop-pathology-gguf</a></strong></li></ul><p><sub>2026-11-14 · 1,409 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_base_patch8_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_base_patch8_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 1,400 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_base_patch16_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_base_patch16_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 1,280 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/PandyaJeet/gemma4-e4b-plant-pathology-gguf\">PandyaJeet/gemma4-e4b-plant-pathology-gguf</a></strong></li></ul><p><sub>2026-11-13 · 1,007 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/jersobh/qwen2.5-1.5b-crop-pathology-merged16b\">jersobh/qwen2.5-1.5b-crop-pathology-merged16b</a></strong></li></ul><p><sub>2026-11-14 · 1,198 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_small_patch16_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_small_patch16_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 869 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_small_patch8_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_small_patch8_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 531 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/mradermacher/Phi_medmcqa_question_generation-pathology_lora-GGUF\">mradermacher/Phi_medmcqa_question_generation-pathology_lora-GGUF</a></strong></li></ul><p><sub>2026-11-19 · 310 downloads</sub></p><ul><li><strong><a href=\"2026-W50-full.md#new-models--datasets\">…and 25 more →</a></strong> — the full new models &amp; datasets list for this week.</li></ul>"
+            }
+          ],
+          "item_count": 0
+        },
+        {
+          "heading": "📄 Peer-Reviewed",
+          "html": "<p><em>Published this week.</em></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43138096/\">Learning Hierarchical Organization for Histopathology Image Analysis.</a></strong></li></ul><p><sub>2026-12-04 · IEEE transactions on neural networks and learning systems</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43136036/\">Pathology-oriented decoding of multiplexed imaging data with machine learning.</a></strong></li></ul><p><sub>2026-12-04 · Journal of microscopy</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43145526/\">Prediction and Evaluation of Immune Subtypes in Papillary Thyroid Carcinoma Based on Immune Cell Infiltration and Whole Slide I…</a></strong></li></ul><p><sub>2026-12-01 · IUBMB life</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43129609/\">Artificial intelligence in pathology: From diagnostic support to scalable clinical infrastructure.</a></strong></li></ul><p><sub>2026-11-17 · Journal of pathology informatics</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43128645/\">Acquisition and demographic factors shape pathology-related variability in respiratory sound analysis.</a></strong></li></ul><p><sub>2026-11-18 · Frontiers in physiology</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43146344/\">Deep learning-assisted detection of interlobular bile duct loss in liver whole-slide images from a primary biliary cholangitis…</a></strong></li></ul><p><sub>2026-11-22 · Journal of pathology informatics</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43146248/\">Machine learning models to predict biochemical relapse based on hematoxylin-eosin staining in patients with prostate cancer. A…</a></strong></li></ul><p><sub>2026-11-22 · Journal of pathology informatics</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43146359/\">From whole-slide prediction to compact visual evidence: Spatial and functional assessment of attention-selected patches.</a></strong></li></ul><p><sub>2026-11-23 · Journal of pathology informatics</sub></p><ul><li><strong><a href=\"2026-W50-full.md#peer-reviewed\">…and 4 more →</a></strong> — the full peer-reviewed list for this week.</li></ul>",
+          "blocks": [
+            {
+              "kind": "prose",
+              "html": "<p><em>Published this week.</em></p>"
+            },
+            {
+              "kind": "prose",
+              "html": "<ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43138096/\">Learning Hierarchical Organization for Histopathology Image Analysis.</a></strong></li></ul><p><sub>2026-12-04 · IEEE transactions on neural networks and learning systems</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43136036/\">Pathology-oriented decoding of multiplexed imaging data with machine learning.</a></strong></li></ul><p><sub>2026-12-04 · Journal of microscopy</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43145526/\">Prediction and Evaluation of Immune Subtypes in Papillary Thyroid Carcinoma Based on Immune Cell Infiltration and Whole Slide I…</a></strong></li></ul><p><sub>2026-12-01 · IUBMB life</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43129609/\">Artificial intelligence in pathology: From diagnostic support to scalable clinical infrastructure.</a></strong></li></ul><p><sub>2026-11-17 · Journal of pathology informatics</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43128645/\">Acquisition and demographic factors shape pathology-related variability in respiratory sound analysis.</a></strong></li></ul><p><sub>2026-11-18 · Frontiers in physiology</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43146344/\">Deep learning-assisted detection of interlobular bile duct loss in liver whole-slide images from a primary biliary cholangitis…</a></strong></li></ul><p><sub>2026-11-22 · Journal of pathology informatics</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43146248/\">Machine learning models to predict biochemical relapse based on hematoxylin-eosin staining in patients with prostate cancer. A…</a></strong></li></ul><p><sub>2026-11-22 · Journal of pathology informatics</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43146359/\">From whole-slide prediction to compact visual evidence: Spatial and functional assessment of attention-selected patches.</a></strong></li></ul><p><sub>2026-11-23 · Journal of pathology informatics</sub></p><ul><li><strong><a href=\"2026-W50-full.md#peer-reviewed\">…and 4 more →</a></strong> — the full peer-reviewed list for this week.</li></ul>"
+            }
+          ],
+          "item_count": 0
+        },
+        {
+          "heading": "📃 Preprints",
+          "html": "<p><em>Not yet peer reviewed — read accordingly.</em></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.00451v1\">BlurQuery: Blur in Physical Pixels as an Acquisition Test for Vision Models</a></strong></li></ul><p><sub>2026-11-30</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.02356v1\">Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem</a></strong></li></ul><p><sub>2026-12-01</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.07604v1\">Language-driven quantification of tumor-infiltrating lymphocytes in breast cancer whole-slide images</a></strong></li></ul><p><sub>2026-12-04</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.02224v1\">Evaluating and Improving Concept Prediction Models for Histopathological Discovery</a></strong></li></ul><p><sub>2026-12-01</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.03678v1\">HealthRouter: Routing Each Image to the Right Collection of Expert Models</a></strong></li></ul><p><sub>2026-12-02</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.05295v1\">Non-small cell lung cancer segmentation in computational pathology based on rule-based synthetic training data</a></strong></li></ul><p><sub>2026-12-03</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.06695v1\">Conflict-Aware Neuro-Symbolic Fusion for Interpretable Multi-Omics Cancer Prognosis</a></strong></li></ul><p><sub>2026-12-04</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2611.40601v1\">PEAR-MIL: Prototype Evidence Aggregation and Retrieval Multi-Instance Learning for Whole Slide Image Classification</a></strong></li></ul><p><sub>2026-11-30</sub></p><ul><li><strong><a href=\"2026-W50-full.md#preprints\">…and 4 more →</a></strong> — the full preprints list for this week.</li></ul><p>&lt;details&gt;&lt;summary&gt;How this was assembled&lt;/summary&gt;</p><ul><li>Candidates fetched: <strong>122</strong></li><li>Already in the catalogue: 1</li><li>Seen in an earlier week: 15</li><li>Duplicated within the batch: 0</li><li>Shown here: <strong>106</strong></li></ul><p>Sources polled: arXiv, PubMed, Hugging Face, GitHub, openFDA. Ranking is advisory — nothing is dropped for scoring low, only ordered.</p><p>&lt;/details&gt;</p>",
+          "blocks": [
+            {
+              "kind": "prose",
+              "html": "<p><em>Not yet peer reviewed — read accordingly.</em></p>"
+            },
+            {
+              "kind": "prose",
+              "html": "<ul><li><strong><a href=\"http://arxiv.org/abs/2612.00451v1\">BlurQuery: Blur in Physical Pixels as an Acquisition Test for Vision Models</a></strong></li></ul><p><sub>2026-11-30</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.02356v1\">Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem</a></strong></li></ul><p><sub>2026-12-01</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.07604v1\">Language-driven quantification of tumor-infiltrating lymphocytes in breast cancer whole-slide images</a></strong></li></ul><p><sub>2026-12-04</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.02224v1\">Evaluating and Improving Concept Prediction Models for Histopathological Discovery</a></strong></li></ul><p><sub>2026-12-01</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.03678v1\">HealthRouter: Routing Each Image to the Right Collection of Expert Models</a></strong></li></ul><p><sub>2026-12-02</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.05295v1\">Non-small cell lung cancer segmentation in computational pathology based on rule-based synthetic training data</a></strong></li></ul><p><sub>2026-12-03</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.06695v1\">Conflict-Aware Neuro-Symbolic Fusion for Interpretable Multi-Omics Cancer Prognosis</a></strong></li></ul><p><sub>2026-12-04</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2611.40601v1\">PEAR-MIL: Prototype Evidence Aggregation and Retrieval Multi-Instance Learning for Whole Slide Image Classification</a></strong></li></ul><p><sub>2026-11-30</sub></p><ul><li><strong><a href=\"2026-W50-full.md#preprints\">…and 4 more →</a></strong> — the full preprints list for this week.</li></ul>"
+            },
+            {
+              "kind": "prose",
+              "html": ""
+            },
+            {
+              "kind": "prose",
+              "html": "<p>&lt;details&gt;&lt;summary&gt;How this was assembled&lt;/summary&gt;</p>"
+            },
+            {
+              "kind": "prose",
+              "html": "<ul><li>Candidates fetched: <strong>122</strong></li><li>Already in the catalogue: 1</li><li>Seen in an earlier week: 15</li><li>Duplicated within the batch: 0</li><li>Shown here: <strong>106</strong></li></ul>"
+            },
+            {
+              "kind": "prose",
+              "html": "<p>Sources polled: arXiv, PubMed, Hugging Face, GitHub, openFDA. Ranking is advisory — nothing is dropped for scoring low, only ordered.</p>"
+            },
+            {
+              "kind": "prose",
+              "html": "<p>&lt;/details&gt;</p>"
+            }
+          ],
+          "item_count": 0
+        }
+      ],
+      "source": "https://github.com/atultiwari/awesome-ai-pathology/blob/main/digest/2026-W50.md"
+    },
     {
       "id": "2026-W49",
       "year": 2026,
