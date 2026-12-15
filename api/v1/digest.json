@@ -1,10 +1,112 @@
 {
   "generated_at": "2026-12-14",
   "schema_version": "1.0.0",
-  "count": 18,
-  "latest": "2026-W50",
-  "pending_review": 17,
+  "count": 19,
+  "latest": "2026-W51",
+  "pending_review": 18,
   "issues": [
+    {
+      "id": "2026-W51",
+      "year": 2026,
+      "week": 51,
+      "title": "This Week in AI Pathology — 2026, week 51",
+      "reviewed": false,
+      "reviewed_on": null,
+      "intro_html": "<blockquote><p> <strong>Awaiting review</strong> — assembled automatically and published without a pathologist reading it first.</p></blockquote><p>&gt;</p><blockquote><p>This is the trade this project makes on purpose: you get the week's work while it is still this week's, and the reading happens after. Nothing has been filtered out to make that safe — preprints, model releases and small repositories are all here, because leaving them out would defeat the point of a weekly issue.</p></blockquote><p>&gt;</p><blockquote><p><strong>So treat everything below as a pointer, not a recommendation.</strong> Titles and links are reproduced as their source published them. Nothing here has been read, checked, or validated for clinical use, and appearing here is not endorsement. Preprints in particular have not been peer reviewed.</p></blockquote><p>&gt;</p><blockquote><p>This issue will be marked reviewed once it has been read. If something should not be here, <a href=\"https://github.com/atultiwari/awesome-ai-pathology/issues/new/choose\">tell us</a> — it will be corrected or withdrawn.</p></blockquote><p>106 items.</p>",
+      "intro_blocks": [
+        {
+          "kind": "prose",
+          "html": "<blockquote><p> <strong>Awaiting review</strong> — assembled automatically and published without a pathologist reading it first.</p></blockquote><p>&gt;</p><blockquote><p>This is the trade this project makes on purpose: you get the week's work while it is still this week's, and the reading happens after. Nothing has been filtered out to make that safe — preprints, model releases and small repositories are all here, because leaving them out would defeat the point of a weekly issue.</p></blockquote><p>&gt;</p><blockquote><p><strong>So treat everything below as a pointer, not a recommendation.</strong> Titles and links are reproduced as their source published them. Nothing here has been read, checked, or validated for clinical use, and appearing here is not endorsement. Preprints in particular have not been peer reviewed.</p></blockquote><p>&gt;</p><blockquote><p>This issue will be marked reviewed once it has been read. If something should not be here, <a href=\"https://github.com/atultiwari/awesome-ai-pathology/issues/new/choose\">tell us</a> — it will be corrected or withdrawn.</p></blockquote>"
+        },
+        {
+          "kind": "prose",
+          "html": "<p>106 items.</p>"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "🛠️ New Tools",
+          "html": "<p><em>Repositories released or newly discovered.</em></p><ul><li><strong><a href=\"https://github.com/cumc-dcpl/cumc-dcpl-catalog\">cumc-dcpl/cumc-dcpl-catalog</a></strong></li></ul><p><sub>2026-11-20</sub></p><ul><li><strong><a href=\"https://github.com/glkoons/OsteoVision\">glkoons/OsteoVision</a></strong></li></ul><p><sub>2026-11-26</sub></p><ul><li><strong><a href=\"https://github.com/GuanQIANG1999/multimodal-breast-cancer-prognosis\">GuanQIANG1999/multimodal-breast-cancer-prognosis</a></strong></li></ul><p><sub>2026-11-23</sub></p><ul><li><strong><a href=\"https://github.com/wsk54547214/small-sample-pathology-model-evaluation\">wsk54547214/small-sample-pathology-model-evaluation</a></strong></li></ul><p><sub>2026-12-11</sub></p><ul><li><strong><a href=\"https://github.com/TTDiang2/TT_SlideViewer\">TTDiang2/TT_SlideViewer</a></strong></li></ul><p><sub>2026-11-17 · ★ 2</sub></p><ul><li><strong><a href=\"https://github.com/caigoufirst/MoTiP\">caigoufirst/MoTiP</a></strong></li></ul><p><sub>2026-11-30 · ★ 2</sub></p><ul><li><strong><a href=\"https://github.com/Saketh1966/PathoAI-Cancer-Detection\">Saketh1966/PathoAI-Cancer-Detection</a></strong></li></ul><p><sub>2026-12-02</sub></p><ul><li><strong><a href=\"https://github.com/bitroc-ai/bitpath-viewer\">bitroc-ai/bitpath-viewer</a></strong></li></ul><p><sub>2026-12-04 · ★ 1</sub></p><ul><li><strong><a href=\"2026-W51-full.md#new-tools\">…and 41 more →</a></strong> — the full new tools list for this week.</li></ul>",
+          "blocks": [
+            {
+              "kind": "prose",
+              "html": "<p><em>Repositories released or newly discovered.</em></p>"
+            },
+            {
+              "kind": "prose",
+              "html": "<ul><li><strong><a href=\"https://github.com/cumc-dcpl/cumc-dcpl-catalog\">cumc-dcpl/cumc-dcpl-catalog</a></strong></li></ul><p><sub>2026-11-20</sub></p><ul><li><strong><a href=\"https://github.com/glkoons/OsteoVision\">glkoons/OsteoVision</a></strong></li></ul><p><sub>2026-11-26</sub></p><ul><li><strong><a href=\"https://github.com/GuanQIANG1999/multimodal-breast-cancer-prognosis\">GuanQIANG1999/multimodal-breast-cancer-prognosis</a></strong></li></ul><p><sub>2026-11-23</sub></p><ul><li><strong><a href=\"https://github.com/wsk54547214/small-sample-pathology-model-evaluation\">wsk54547214/small-sample-pathology-model-evaluation</a></strong></li></ul><p><sub>2026-12-11</sub></p><ul><li><strong><a href=\"https://github.com/TTDiang2/TT_SlideViewer\">TTDiang2/TT_SlideViewer</a></strong></li></ul><p><sub>2026-11-17 · ★ 2</sub></p><ul><li><strong><a href=\"https://github.com/caigoufirst/MoTiP\">caigoufirst/MoTiP</a></strong></li></ul><p><sub>2026-11-30 · ★ 2</sub></p><ul><li><strong><a href=\"https://github.com/Saketh1966/PathoAI-Cancer-Detection\">Saketh1966/PathoAI-Cancer-Detection</a></strong></li></ul><p><sub>2026-12-02</sub></p><ul><li><strong><a href=\"https://github.com/bitroc-ai/bitpath-viewer\">bitroc-ai/bitpath-viewer</a></strong></li></ul><p><sub>2026-12-04 · ★ 1</sub></p><ul><li><strong><a href=\"2026-W51-full.md#new-tools\">…and 41 more →</a></strong> — the full new tools list for this week.</li></ul>"
+            }
+          ],
+          "item_count": 0
+        },
+        {
+          "heading": "🧠 New Models & Datasets",
+          "html": "<p><em>Weights and data published openly.</em></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_base_patch8_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_base_patch8_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 1,361 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_base_patch16_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_base_patch16_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 903 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/jersobh/qwen2.5-1.5b-crop-pathology-gguf\">jersobh/qwen2.5-1.5b-crop-pathology-gguf</a></strong></li></ul><p><sub>2026-11-14 · 619 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_small_patch16_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_small_patch16_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 677 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/MONAI/pathology_nuclei_classification\">MONAI/pathology_nuclei_classification</a></strong></li></ul><p><sub>2026-12-11</sub></p><ul><li><strong><a href=\"https://huggingface.co/MONAI/pathology_nuclei_segmentation_classification\">MONAI/pathology_nuclei_segmentation_classification</a></strong></li></ul><p><sub>2026-12-11</sub></p><ul><li><strong><a href=\"https://huggingface.co/MONAI/pathology_nuclick_annotation\">MONAI/pathology_nuclick_annotation</a></strong></li></ul><p><sub>2026-12-11</sub></p><ul><li><strong><a href=\"https://huggingface.co/PandyaJeet/gemma4-e4b-plant-pathology-gguf\">PandyaJeet/gemma4-e4b-plant-pathology-gguf</a></strong></li></ul><p><sub>2026-11-13 · 847 downloads</sub></p><ul><li><strong><a href=\"2026-W51-full.md#new-models--datasets\">…and 25 more →</a></strong> — the full new models &amp; datasets list for this week.</li></ul>",
+          "blocks": [
+            {
+              "kind": "prose",
+              "html": "<p><em>Weights and data published openly.</em></p>"
+            },
+            {
+              "kind": "prose",
+              "html": "<ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_base_patch8_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_base_patch8_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 1,361 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_base_patch16_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_base_patch16_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 903 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/jersobh/qwen2.5-1.5b-crop-pathology-gguf\">jersobh/qwen2.5-1.5b-crop-pathology-gguf</a></strong></li></ul><p><sub>2026-11-14 · 619 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/1aurent/vit_small_patch16_224.kaiko_ai_towards_large_pathology_fms\">1aurent/vit_small_patch16_224.kaiko_ai_towards_large_pathology_fms</a></strong></li></ul><p><sub>2026-11-23 · 677 downloads</sub></p><ul><li><strong><a href=\"https://huggingface.co/MONAI/pathology_nuclei_classification\">MONAI/pathology_nuclei_classification</a></strong></li></ul><p><sub>2026-12-11</sub></p><ul><li><strong><a href=\"https://huggingface.co/MONAI/pathology_nuclei_segmentation_classification\">MONAI/pathology_nuclei_segmentation_classification</a></strong></li></ul><p><sub>2026-12-11</sub></p><ul><li><strong><a href=\"https://huggingface.co/MONAI/pathology_nuclick_annotation\">MONAI/pathology_nuclick_annotation</a></strong></li></ul><p><sub>2026-12-11</sub></p><ul><li><strong><a href=\"https://huggingface.co/PandyaJeet/gemma4-e4b-plant-pathology-gguf\">PandyaJeet/gemma4-e4b-plant-pathology-gguf</a></strong></li></ul><p><sub>2026-11-13 · 847 downloads</sub></p><ul><li><strong><a href=\"2026-W51-full.md#new-models--datasets\">…and 25 more →</a></strong> — the full new models &amp; datasets list for this week.</li></ul>"
+            }
+          ],
+          "item_count": 0
+        },
+        {
+          "heading": "📄 Peer-Reviewed",
+          "html": "<p><em>Published this week.</em></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43180386/\">A Multicenter Swedish Histopathology Image Dataset of Pediatric Central Nervous System Tumors.</a></strong></li></ul><p><sub>2026-12-12 · Scientific data</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43168932/\">Multicenter evaluation of deep learning architectures for nuclear instance segmentation and cytological categorization in oral…</a></strong></li></ul><p><sub>2026-11-26 · Journal of pathology informatics</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43172081/\">Digital Pathology Artificial Intelligence for Precision Oncology.</a></strong></li></ul><p><sub>2026-12-11 · Seminars in radiation oncology</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43181194/\">Vetr-AI: A unified framework for model-agnostic whole-slide image analysis.</a></strong></li></ul><p><sub>2026-12-12 · Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB)</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43183205/\">Summary of the 2026 Society of Toxicologic Pathology Town Hall: The Use of Artificial Intelligence in Toxicologic Pathology.</a></strong></li></ul><p><sub>2026-12-14 · Toxicologic pathology</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43183213/\">The future of histopathology descriptions in the age of artificial intelligence: Learning to describe before learning to diagnose.</a></strong></li></ul><p><sub>2026-12-14 · Veterinary pathology</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43174559/\">Memory-Augmented Hierarchical Graph Transformer with Dynamic Clinical Knowledge Memory for Explainable Lung Cancer Histopatholo…</a></strong></li></ul><p><sub>2026-12-07 · Diagnostics (Basel, Switzerland)</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43179792/\">Automated classification of AB, B1, and B2 thymoma subtypes using a consensus-trained deep learning model on H&amp;E whole-slide im…</a></strong></li></ul><p><sub>2026-12-09 · Lung cancer (Amsterdam, Netherlands)</sub></p><ul><li><strong><a href=\"2026-W51-full.md#peer-reviewed\">…and 4 more →</a></strong> — the full peer-reviewed list for this week.</li></ul>",
+          "blocks": [
+            {
+              "kind": "prose",
+              "html": "<p><em>Published this week.</em></p>"
+            },
+            {
+              "kind": "prose",
+              "html": "<ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43180386/\">A Multicenter Swedish Histopathology Image Dataset of Pediatric Central Nervous System Tumors.</a></strong></li></ul><p><sub>2026-12-12 · Scientific data</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43168932/\">Multicenter evaluation of deep learning architectures for nuclear instance segmentation and cytological categorization in oral…</a></strong></li></ul><p><sub>2026-11-26 · Journal of pathology informatics</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43172081/\">Digital Pathology Artificial Intelligence for Precision Oncology.</a></strong></li></ul><p><sub>2026-12-11 · Seminars in radiation oncology</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43181194/\">Vetr-AI: A unified framework for model-agnostic whole-slide image analysis.</a></strong></li></ul><p><sub>2026-12-12 · Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB)</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43183205/\">Summary of the 2026 Society of Toxicologic Pathology Town Hall: The Use of Artificial Intelligence in Toxicologic Pathology.</a></strong></li></ul><p><sub>2026-12-14 · Toxicologic pathology</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43183213/\">The future of histopathology descriptions in the age of artificial intelligence: Learning to describe before learning to diagnose.</a></strong></li></ul><p><sub>2026-12-14 · Veterinary pathology</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43174559/\">Memory-Augmented Hierarchical Graph Transformer with Dynamic Clinical Knowledge Memory for Explainable Lung Cancer Histopatholo…</a></strong></li></ul><p><sub>2026-12-07 · Diagnostics (Basel, Switzerland)</sub></p><ul><li><strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43179792/\">Automated classification of AB, B1, and B2 thymoma subtypes using a consensus-trained deep learning model on H&amp;E whole-slide im…</a></strong></li></ul><p><sub>2026-12-09 · Lung cancer (Amsterdam, Netherlands)</sub></p><ul><li><strong><a href=\"2026-W51-full.md#peer-reviewed\">…and 4 more →</a></strong> — the full peer-reviewed list for this week.</li></ul>"
+            }
+          ],
+          "item_count": 0
+        },
+        {
+          "heading": "📃 Preprints",
+          "html": "<p><em>Not yet peer reviewed — read accordingly.</em></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.15465v1\">CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology</a></strong></li></ul><p><sub>2026-12-09</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.14605v1\">PathoAlign: Pathology-Adapted Dense Correspondence for Gigapixel Whole-Slide Image Registration</a></strong></li></ul><p><sub>2026-12-09</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.18876v1\">Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification</a></strong></li></ul><p><sub>2026-12-11</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.11642v1\">Towards Standardizing H&amp;E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA</a></strong></li></ul><p><sub>2026-12-07</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.14475v1\">FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs</a></strong></li></ul><p><sub>2026-12-09</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.17321v1\">A reliable AI-powered Kaplan-Meier estimator</a></strong></li></ul><p><sub>2026-12-10</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.18597v1\">Phase-space splatting: Fourier-transform-free Fourier ptychography with Gabor atoms</a></strong></li></ul><p><sub>2026-12-11</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.10692v1\">PRESS: Pooled Regional Gene Expression for Nuclear Instance Segmentation and Subtyping in H&amp;E Images</a></strong></li></ul><p><sub>2026-12-07</sub></p><ul><li><strong><a href=\"2026-W51-full.md#preprints\">…and 4 more →</a></strong> — the full preprints list for this week.</li></ul><p>&lt;details&gt;&lt;summary&gt;How this was assembled&lt;/summary&gt;</p><ul><li>Candidates fetched: <strong>122</strong></li><li>Already in the catalogue: 1</li><li>Seen in an earlier week: 15</li><li>Duplicated within the batch: 0</li><li>Shown here: <strong>106</strong></li></ul><p>Sources polled: arXiv, PubMed, Hugging Face, GitHub, openFDA. Ranking is advisory — nothing is dropped for scoring low, only ordered.</p><p>&lt;/details&gt;</p>",
+          "blocks": [
+            {
+              "kind": "prose",
+              "html": "<p><em>Not yet peer reviewed — read accordingly.</em></p>"
+            },
+            {
+              "kind": "prose",
+              "html": "<ul><li><strong><a href=\"http://arxiv.org/abs/2612.15465v1\">CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology</a></strong></li></ul><p><sub>2026-12-09</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.14605v1\">PathoAlign: Pathology-Adapted Dense Correspondence for Gigapixel Whole-Slide Image Registration</a></strong></li></ul><p><sub>2026-12-09</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.18876v1\">Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification</a></strong></li></ul><p><sub>2026-12-11</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.11642v1\">Towards Standardizing H&amp;E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA</a></strong></li></ul><p><sub>2026-12-07</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.14475v1\">FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs</a></strong></li></ul><p><sub>2026-12-09</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.17321v1\">A reliable AI-powered Kaplan-Meier estimator</a></strong></li></ul><p><sub>2026-12-10</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.18597v1\">Phase-space splatting: Fourier-transform-free Fourier ptychography with Gabor atoms</a></strong></li></ul><p><sub>2026-12-11</sub></p><ul><li><strong><a href=\"http://arxiv.org/abs/2612.10692v1\">PRESS: Pooled Regional Gene Expression for Nuclear Instance Segmentation and Subtyping in H&amp;E Images</a></strong></li></ul><p><sub>2026-12-07</sub></p><ul><li><strong><a href=\"2026-W51-full.md#preprints\">…and 4 more →</a></strong> — the full preprints list for this week.</li></ul>"
+            },
+            {
+              "kind": "prose",
+              "html": ""
+            },
+            {
+              "kind": "prose",
+              "html": "<p>&lt;details&gt;&lt;summary&gt;How this was assembled&lt;/summary&gt;</p>"
+            },
+            {
+              "kind": "prose",
+              "html": "<ul><li>Candidates fetched: <strong>122</strong></li><li>Already in the catalogue: 1</li><li>Seen in an earlier week: 15</li><li>Duplicated within the batch: 0</li><li>Shown here: <strong>106</strong></li></ul>"
+            },
+            {
+              "kind": "prose",
+              "html": "<p>Sources polled: arXiv, PubMed, Hugging Face, GitHub, openFDA. Ranking is advisory — nothing is dropped for scoring low, only ordered.</p>"
+            },
+            {
+              "kind": "prose",
+              "html": "<p>&lt;/details&gt;</p>"
+            }
+          ],
+          "item_count": 0
+        }
+      ],
+      "source": "https://github.com/atultiwari/awesome-ai-pathology/blob/main/digest/2026-W51.md"
+    },
     {
       "id": "2026-W50",
       "year": 2026,
