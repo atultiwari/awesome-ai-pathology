@@ -58,7 +58,7 @@ summary: Pairs a tile-level encoder with a LongNet-based slide aggregator so who
 added_on: '2026-08-01'
 last_verified: '2026-08-01'
 metrics:
-  github_stars: 649
+  github_stars: 650
   last_commit: '2026-08-07'
-  hf_downloads: 30917
-  refreshed_on: '2026-12-18'
+  hf_downloads: 30438
+  refreshed_on: '2026-12-19'
