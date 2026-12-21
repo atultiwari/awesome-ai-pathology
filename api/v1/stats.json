@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "total_entries": 125,
   "by_category": {
     "agent-mcp": 4,
@@ -43,7 +43,7 @@
     "works-offline": 73,
     "no-scanner-needed": 83,
     "low-resource": 45,
-    "stale-shelf": 21
+    "stale-shelf": 22
   },
   "maintainer": {
     "name": "Dr. Atul Tiwari",
