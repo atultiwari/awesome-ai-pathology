@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "schema_version": "1.0.0",
   "count": 125,
   "entries": [
@@ -290,7 +290,7 @@
         "github_stars": 689,
         "last_commit": "2023-09-12",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": [
@@ -364,7 +364,7 @@
         "github_stars": 17,
         "last_commit": "2026-11-04",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": [
@@ -738,7 +738,7 @@
         "github_stars": 2491,
         "last_commit": "2026-12-22",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -818,7 +818,7 @@
         "github_stars": 404,
         "last_commit": "2025-07-23",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -965,7 +965,7 @@
         "github_stars": 1784,
         "last_commit": "2025-04-14",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -1041,8 +1041,8 @@
       "metrics": {
         "github_stars": 6,
         "last_commit": "2026-07-23",
-        "hf_downloads": 134,
-        "refreshed_on": "2026-12-25"
+        "hf_downloads": 135,
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -1123,7 +1123,7 @@
         "github_stars": 546,
         "last_commit": "2025-03-26",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -1275,7 +1275,7 @@
         "github_stars": 31,
         "last_commit": "2025-06-09",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -1812,7 +1812,7 @@
         "github_stars": 141,
         "last_commit": "2026-12-12",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": []
@@ -1958,7 +1958,7 @@
         "github_stars": 4,
         "last_commit": "2024-12-04",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -2037,7 +2037,7 @@
         "github_stars": 2,
         "last_commit": "2025-12-16",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -2401,7 +2401,7 @@
         "github_stars": 136,
         "last_commit": "2025-12-27",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -2624,8 +2624,8 @@
       "metrics": {
         "github_stars": 462,
         "last_commit": "2026-04-16",
-        "hf_downloads": 54974,
-        "refreshed_on": "2026-12-25"
+        "hf_downloads": 54876,
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -2788,7 +2788,7 @@
         "github_stars": 493,
         "last_commit": "2026-12-17",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": [
@@ -2868,7 +2868,7 @@
         "github_stars": 338,
         "last_commit": "2026-12-17",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -3021,7 +3021,7 @@
         "github_stars": 762,
         "last_commit": "2023-10-27",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -3102,7 +3102,7 @@
         "github_stars": 56,
         "last_commit": "2026-11-02",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -3463,7 +3463,7 @@
         "github_stars": 262,
         "last_commit": "2026-09-29",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -3610,7 +3610,7 @@
         "github_stars": 176,
         "last_commit": "2024-12-20",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -3680,9 +3680,9 @@
       "summary": "Curated index of documented failure modes: site and batch confounding, scanner and stain variability, distribution shift after deployment, miscalibrated confidence, hallucinated findings in generative models, and automation bias in the reader.",
       "metrics": {
         "github_stars": 6,
-        "last_commit": "2026-12-24",
+        "last_commit": "2026-12-25",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "beginner",
       "facets": [
@@ -3834,7 +3834,7 @@
         "github_stars": 2244,
         "last_commit": "2025-06-04",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -3991,7 +3991,7 @@
         "github_stars": 14,
         "last_commit": "2022-06-19",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -4078,7 +4078,7 @@
         "github_stars": 252,
         "last_commit": "2025-10-26",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -4233,7 +4233,7 @@
         "github_stars": 183,
         "last_commit": "2026-12-22",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": [
@@ -4314,7 +4314,7 @@
         "github_stars": 222,
         "last_commit": "2026-12-22",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -4470,7 +4470,7 @@
         "github_stars": 529,
         "last_commit": "2026-12-03",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": [
@@ -4696,7 +4696,7 @@
         "github_stars": 65,
         "last_commit": "2025-06-18",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -5078,7 +5078,7 @@
         "github_stars": 58,
         "last_commit": "2026-12-15",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": []
@@ -5223,7 +5223,7 @@
         "github_stars": 137,
         "last_commit": "2024-04-11",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -5299,8 +5299,8 @@
       "metrics": {
         "github_stars": null,
         "last_commit": null,
-        "hf_downloads": 127,
-        "refreshed_on": "2026-12-25"
+        "hf_downloads": 140,
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -5384,7 +5384,7 @@
         "github_stars": 130,
         "last_commit": "2024-05-08",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -5537,7 +5537,7 @@
         "github_stars": 12,
         "last_commit": "2026-03-19",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -5611,7 +5611,7 @@
         "github_stars": 1,
         "last_commit": "2024-03-14",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "beginner",
       "facets": [
@@ -5686,8 +5686,8 @@
       "metrics": {
         "github_stars": null,
         "last_commit": null,
-        "hf_downloads": 94,
-        "refreshed_on": "2026-12-25"
+        "hf_downloads": 100,
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -5773,7 +5773,7 @@
         "github_stars": 470,
         "last_commit": "2026-08-14",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": [
@@ -5849,8 +5849,8 @@
       "metrics": {
         "github_stars": 39,
         "last_commit": "2024-12-11",
-        "hf_downloads": 3179,
-        "refreshed_on": "2026-12-25"
+        "hf_downloads": 2580,
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -5932,7 +5932,7 @@
         "github_stars": 81,
         "last_commit": "2026-11-05",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": [
@@ -6010,7 +6010,7 @@
         "github_stars": 164,
         "last_commit": "2025-11-07",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -6088,7 +6088,7 @@
         "github_stars": 112,
         "last_commit": "2025-11-17",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -6376,7 +6376,7 @@
         "github_stars": 29,
         "last_commit": "2026-01-28",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -6528,8 +6528,8 @@
       "metrics": {
         "github_stars": 16,
         "last_commit": "2022-12-09",
-        "hf_downloads": 14733,
-        "refreshed_on": "2026-12-25"
+        "hf_downloads": 14319,
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -6610,8 +6610,8 @@
       "metrics": {
         "github_stars": null,
         "last_commit": null,
-        "hf_downloads": 27239,
-        "refreshed_on": "2026-12-25"
+        "hf_downloads": 28284,
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -6762,7 +6762,7 @@
         "github_stars": 383,
         "last_commit": "2023-09-20",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -6997,8 +6997,8 @@
       "metrics": {
         "github_stars": 650,
         "last_commit": "2026-08-07",
-        "hf_downloads": 25609,
-        "refreshed_on": "2026-12-25"
+        "hf_downloads": 26456,
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -7075,7 +7075,7 @@
         "github_stars": 190,
         "last_commit": "2024-01-18",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -7156,7 +7156,7 @@
         "github_stars": 90,
         "last_commit": "2024-06-28",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -7251,7 +7251,7 @@
         "github_stars": 1493,
         "last_commit": "2026-12-17",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "beginner",
       "facets": [
@@ -7335,7 +7335,7 @@
         "github_stars": 102,
         "last_commit": "2026-07-06",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": [
@@ -7418,7 +7418,7 @@
         "github_stars": 31,
         "last_commit": "2026-07-02",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": [
@@ -7503,7 +7503,7 @@
         "github_stars": 52,
         "last_commit": "2026-06-25",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": [
@@ -7655,7 +7655,7 @@
         "github_stars": 55324,
         "last_commit": "2024-09-18",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -7873,10 +7873,10 @@
       },
       "summary": "Assistant designed for gigapixel whole-slide input, released with the Slide-Instruction training set and the SlideBench-VQA evaluation set built from TCGA and BCNB.",
       "metrics": {
-        "github_stars": 143,
+        "github_stars": 144,
         "last_commit": "2026-11-22",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -7956,7 +7956,7 @@
         "github_stars": 379,
         "last_commit": "2026-11-30",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -8032,7 +8032,7 @@
         "github_stars": 3,
         "last_commit": "2025-08-19",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -8335,7 +8335,7 @@
         "github_stars": 153,
         "last_commit": "2021-09-08",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -8556,10 +8556,10 @@
       "added_on": "2026-08-01",
       "last_verified": "2026-08-01",
       "metrics": {
-        "github_stars": 1303,
+        "github_stars": 1304,
         "last_commit": "2026-02-14",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -8728,7 +8728,7 @@
         "github_stars": 575,
         "last_commit": "2026-12-11",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": [
@@ -8808,8 +8808,8 @@
       "metrics": {
         "github_stars": 385,
         "last_commit": "2025-12-13",
-        "hf_downloads": 26952,
-        "refreshed_on": "2026-12-25"
+        "hf_downloads": 28261,
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -8884,7 +8884,7 @@
         "github_stars": 195,
         "last_commit": "2025-11-13",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -8964,7 +8964,7 @@
         "github_stars": 679,
         "last_commit": "2026-11-26",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -9113,8 +9113,8 @@
       "metrics": {
         "github_stars": 801,
         "last_commit": "2025-03-26",
-        "hf_downloads": 108244,
-        "refreshed_on": "2026-12-25"
+        "hf_downloads": 90462,
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -9194,7 +9194,7 @@
         "github_stars": 105,
         "last_commit": "2026-04-06",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -9270,8 +9270,8 @@
       "metrics": {
         "github_stars": null,
         "last_commit": null,
-        "hf_downloads": 34212,
-        "refreshed_on": "2026-12-25"
+        "hf_downloads": 35494,
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "advanced",
       "facets": [
@@ -9576,7 +9576,7 @@
         "github_stars": 89,
         "last_commit": "2024-07-11",
         "hf_downloads": null,
-        "refreshed_on": "2026-12-25"
+        "refreshed_on": "2026-12-26"
       },
       "skill_level": "intermediate",
       "facets": [
