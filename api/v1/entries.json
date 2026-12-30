@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "schema_version": "1.0.0",
-  "count": 125,
+  "count": 126,
   "entries": [
     {
       "subcategories": [],
@@ -7960,6 +7960,90 @@
       },
       "skill_level": "advanced",
       "facets": [
+        "works-offline"
+      ]
+    },
+    {
+      "subcategories": [],
+      "tasks": [
+        "annotation",
+        "classification",
+        "wsi-io"
+      ],
+      "subspecialty": [
+        "any"
+      ],
+      "organs": [
+        "any"
+      ],
+      "modality": [
+        "wsi",
+        "brightfield",
+        "fluorescence",
+        "he"
+      ],
+      "granularity": [
+        "G2",
+        "G3"
+      ],
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "maintainers": [
+        "Nickita Panin (ounme)"
+      ],
+      "related": [
+        "qupath",
+        "openslide"
+      ],
+      "licence_notes": null,
+      "self_hostable": true,
+      "sends_data_offsite": false,
+      "offline_capable": true,
+      "hardware_floor": "cpu",
+      "bandwidth": "none",
+      "needs_scanner": true,
+      "min_ram_gb": null,
+      "clinician_note": "Free desktop viewer for whole-slide images with annotation tools and a train-by-example pixel classifier. Runs locally and does not upload slides anywhere.",
+      "caveats": "Research use only, not a medical device. Format support is narrower than OpenSlide-based viewers; MRXS, NDPI, SCN, BIF and CZI are not supported.",
+      "featured": false,
+      "showcase": false,
+      "id": "slideviewer",
+      "name": "SlideViewer",
+      "tagline": "Desktop whole-slide image viewer with annotation tools and a pixel classifier.",
+      "category": "software-viewer",
+      "audience": [
+        "clinician",
+        "researcher",
+        "developer"
+      ],
+      "stage": "beta",
+      "regulatory": {
+        "status": "ruo",
+        "detail": "Research use only. Not for primary diagnosis.",
+        "reference": null,
+        "verified_on": "2026-12-31"
+      },
+      "licence": "Apache-2.0",
+      "cost": "free",
+      "links": {
+        "repo": "https://github.com/ounme/slideviewer",
+        "docs": "https://github.com/ounme/slideviewer#readme"
+      },
+      "origin": "community",
+      "summary": "Python and PySide6 desktop application for viewing and annotating whole-slide images with native readers for SVS, OME-TIFF, QPTIFF and cloupe, a persistent vector annotation tile pyramid, QuPath-compatible GeoJSON sidecars and an interactive pixel classifier.",
+      "added_on": "2026-12-31",
+      "last_verified": "2026-12-31",
+      "metrics": {
+        "github_stars": null,
+        "last_commit": null,
+        "hf_downloads": null,
+        "refreshed_on": null
+      },
+      "skill_level": "intermediate",
+      "facets": [
+        "runs-on-laptop",
         "works-offline"
       ]
     },
