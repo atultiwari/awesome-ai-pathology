@@ -5,7 +5,7 @@
 
 <p align='center'>
   <a href='https://github.com/sindresorhus/awesome'><img src='https://awesome.re/badge.svg' alt='Awesome'></a>
-  <img src='https://img.shields.io/badge/entries-125-blue.svg' alt='entries'>
+  <img src='https://img.shields.io/badge/entries-126-blue.svg' alt='entries'>
   <a href='LICENSE'><img src='https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg' alt='content licence'></a>
   <a href='LICENSE-CODE'><img src='https://img.shields.io/badge/code-MIT-lightgrey.svg' alt='code licence'></a>
 </p>
@@ -46,7 +46,7 @@ Assembled automatically every week so the week's work reaches you while it is st
 - [Vision-Language Models](#vision-language-models) (21)
 - [Task-Specific Models](#task-specific-models) (10)
 - [Spatial & Multi-Omics](#spatial--multi-omics) (5)
-- [Software — Viewers & Platforms](#software--viewers--platforms) (5)
+- [Software — Viewers & Platforms](#software--viewers--platforms) (6)
 - [QuPath Extensions & Scripts](#qupath-extensions--scripts) (4)
 - [Developer Libraries & Frameworks](#developer-libraries--frameworks) (7)
 - [Datasets](#datasets) (9)
@@ -152,6 +152,7 @@ Assembled automatically every week so the week's work reaches you while it is st
 | **[Digital Slide Archive](https://digitalslidearchive.github.io/digital_slide_archive/)** | Server platform for managing, annotating and analysing large slide collections. | [![Research use only](https://img.shields.io/badge/Status-RUO-grey)](browse/regulatory/ruo.md) | free · workstation gpu | [`Annotate slides`](browse/task/annotation.md) [`Manage slides and metadata`](browse/task/data-management.md) [`Segment tissue regions`](browse/task/tissue-segmentation.md) | [![Code](https://img.shields.io/badge/Code-link-green)](https://github.com/DigitalSlideArchive/digital_slide_archive) [![Site](https://img.shields.io/badge/Site-link-ffb6c1)](https://digitalslidearchive.github.io/digital_slide_archive/) |
 | **[OMERO](https://www.openmicroscopy.org/omero/)** | Image data management server for microscopy, including whole-slide images. | [![Research use only](https://img.shields.io/badge/Status-RUO-grey)](browse/regulatory/ruo.md) | free · workstation gpu | [`Manage slides and metadata`](browse/task/data-management.md) [`Annotate slides`](browse/task/annotation.md) | [![Code](https://img.shields.io/badge/Code-link-green)](https://github.com/ome/openmicroscopy) [![Site](https://img.shields.io/badge/Site-link-ffb6c1)](https://www.openmicroscopy.org/omero/) |
 | **[QuPath](https://qupath.github.io/)** | Open-source desktop software for whole-slide image analysis and annotation. | [![Research use only](https://img.shields.io/badge/Status-RUO-grey)](browse/regulatory/ruo.md) | free · cpu · 🌍 | [`Annotate slides`](browse/task/annotation.md) [`Detect and count cells`](browse/task/cell-detection.md) [`Quantify IHC`](browse/task/ihc-quantification.md) | [![Code](https://img.shields.io/badge/Code-link-green)](https://github.com/qupath/qupath) [![Paper](https://img.shields.io/badge/Paper-link-1f77b4)](https://doi.org/10.1038/s41598-017-17204-5) [![Docs](https://img.shields.io/badge/Docs-link-6A5ACD)](https://qupath.readthedocs.io/) [![Site](https://img.shields.io/badge/Site-link-ffb6c1)](https://qupath.github.io/) |
+| **[SlideViewer](https://github.com/ounme/slideviewer)** | Desktop whole-slide image viewer with annotation tools and a pixel classifier. | [![Research use only](https://img.shields.io/badge/Status-RUO-grey)](browse/regulatory/ruo.md) | free · cpu | [`Annotate slides`](browse/task/annotation.md) [`Classify slides or patches`](browse/task/classification.md) [`Read and convert slide formats`](browse/task/wsi-io.md) | [![Code](https://img.shields.io/badge/Code-link-green)](https://github.com/ounme/slideviewer) [![Docs](https://img.shields.io/badge/Docs-link-6A5ACD)](https://github.com/ounme/slideviewer#readme) |
 
 [Browse all Software — Viewers & Platforms →](browse/category/software-viewer.md)
 

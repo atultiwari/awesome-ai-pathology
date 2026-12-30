@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "entries": [
     {
       "id": "arch-dataset",
@@ -1770,6 +1770,24 @@
         "any"
       ],
       "skill_level": "advanced"
+    },
+    {
+      "id": "slideviewer",
+      "name": "SlideViewer",
+      "tagline": "Desktop whole-slide image viewer with annotation tools and a pixel classifier.",
+      "category": "software-viewer",
+      "tasks": [
+        "annotation",
+        "classification",
+        "wsi-io"
+      ],
+      "subspecialty": [
+        "any"
+      ],
+      "organs": [
+        "any"
+      ],
+      "skill_level": "intermediate"
     },
     {
       "id": "slip-mil",

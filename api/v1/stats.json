@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30",
-  "total_entries": 125,
+  "generated_at": "2026-12-31",
+  "total_entries": 126,
   "by_category": {
     "agent-mcp": 4,
     "app": 2,
@@ -15,7 +15,7 @@
     "meta": 1,
     "prompt-skill": 1,
     "qupath-extension": 4,
-    "software-viewer": 5,
+    "software-viewer": 6,
     "spatial-omics": 5,
     "standard-interop": 8,
     "task-specific-model": 10,
@@ -26,21 +26,21 @@
     "fda-510k": 11,
     "fda-de-novo": 2,
     "not-applicable": 48,
-    "ruo": 64
+    "ruo": 65
   },
   "by_stage": {
-    "beta": 5,
+    "beta": 6,
     "production": 90,
     "research": 30
   },
   "by_skill_level": {
     "beginner": 18,
-    "intermediate": 43,
+    "intermediate": 44,
     "advanced": 64
   },
   "derived_facets": {
-    "runs-on-laptop": 91,
-    "works-offline": 73,
+    "runs-on-laptop": 92,
+    "works-offline": 74,
     "no-scanner-needed": 83,
     "low-resource": 45,
     "stale-shelf": 22
